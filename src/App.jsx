@@ -1667,7 +1667,7 @@ export default function App() {
             className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-bold border cursor-pointer shrink-0 ${wp.accentBg}`}
           >
             <Monitor className="h-3.5 w-3.5" />
-            <span>VishalOS 26</span>
+            <span>Vishal</span>
           </button>
 
           <div className="hidden lg:flex items-center gap-1 text-[11px] font-medium">
